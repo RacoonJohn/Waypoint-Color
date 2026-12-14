@@ -1,0 +1,13 @@
+{
+  "pack": {
+    "description": "Better Keep - keep your hotbar & armor, leave your backpack on a head marker",
+    "min_format": [
+      101,
+      1
+    ],
+    "max_format": [
+      101,
+      1
+    ]
+  }
+}
